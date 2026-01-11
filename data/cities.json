@@ -1,0 +1,67 @@
+[
+  {
+    "CityName": "Cairns",
+    "CityCode": 2172797,
+    "Country": "AU"
+  },
+  {
+    "CityName": "London",
+    "CityCode": 2643743,
+    "Country": "GB"
+  },
+  {
+    "CityName": "New York",
+    "CityCode": 5128581,
+    "Country": "US"
+  },
+  {
+    "CityName": "Tokyo",
+    "CityCode": 1850144,
+    "Country": "JP"
+  },
+  {
+    "CityName": "Paris",
+    "CityCode": 2988507,
+    "Country": "FR"
+  },
+  {
+    "CityName": "Dubai",
+    "CityCode": 292223,
+    "Country": "AE"
+  },
+  {
+    "CityName": "Singapore",
+    "CityCode": 1880252,
+    "Country": "SG"
+  },
+  {
+    "CityName": "Sydney",
+    "CityCode": 2147714,
+    "Country": "AU"
+  },
+  {
+    "CityName": "Mumbai",
+    "CityCode": 1275339,
+    "Country": "IN"
+  },
+  {
+    "CityName": "Toronto",
+    "CityCode": 6167865,
+    "Country": "CA"
+  },
+  {
+    "CityName": "Berlin",
+    "CityCode": 2950159,
+    "Country": "DE"
+  },
+  {
+    "CityName": "Barcelona",
+    "CityCode": 3128760,
+    "Country": "ES"
+  },
+  {
+    "CityName": "Colombo",
+    "CityCode": 1248991,
+    "Country": "LK"
+  }
+]
